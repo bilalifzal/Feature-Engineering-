@@ -1,0 +1,21 @@
+# # 1. NumPy ko import karna (Hum 'np' short name use karte hain taaki baar baar poora naam na likhna pare)
+# import numpy as np
+
+# # 2. Ek normal Python list banana
+# my_list = [10, 20, 30, 40, 50]
+# print("Normal List:", my_list)
+
+# # 3. Is list ko NumPy Array mein convert karna
+# my_array = np.array(my_list)
+# print("NumPy Array:", my_array)
+
+# # 4. Check karna ke dono mein kya farq hai
+# print("List ka type:", type(my_list))
+# print("Array ka type:", type(my_array))
+
+import numpy as oo
+py_list=[12,13,14]
+print(py_list)
+
+num_list= oo.array(py_list)
+print(num_list)
