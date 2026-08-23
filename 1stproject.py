@@ -5,7 +5,7 @@ import io
 
 # Yeh hamara messy dataset hai
 messy_csv = """Shop_Name,Contact_Number,City_Address,Email,Website_Status
-"Al-Madina Sweets","+92 300 1234567","Faisalabad, D Ground","madina@yahoo.com","Needs Website"
+"Al-Madina Sweets","+92 300 1234567","Faisalabad{, D Ground","madina@yahoo.com","Needs Website"
 "Burger point","0321-9876543","FSD, Kohinoor","","No Website"
 "Tariq Book Stall","3335557777","faisalabad, aminpur bazar","tariq books at gmail.com","<p>Has old site</p>"
 "  Tech Solutions ","00923001122334","Lahore, Gulberg","info@tech.pk","NaN"
